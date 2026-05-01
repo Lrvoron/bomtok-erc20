@@ -113,8 +113,4 @@ npx hardhat verify --network sepolia 0xEDFb0B4E934E6515E2A027d3af46997dC9c983E1 
 - Owner can burn tokens
 - Two-step ownership transfer works
 
-## Notes
 
-- Keep `.env` private and never commit it.
-- If `.env` is edited, save the file before running commands.
-- For portfolio/demo, use Sepolia test funds only.
